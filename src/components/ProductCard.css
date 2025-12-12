@@ -1,0 +1,41 @@
+.container-card{
+    width: 300px;
+    border: 1px solid black;
+    height: 200px;
+    text-align: center;
+    background-color: rgb(221, 227, 233);
+    border-radius: 10px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+.title-card{
+    margin-top: 10px;
+    color: rgb(80, 78, 78);
+}
+
+.price-card{
+    margin-top: 10px;
+    color: rgb(216, 28, 28);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.category-card{
+    margin-top: 10px;
+    color: rgb(0, 0, 0);
+}
+
+.description-card{
+    margin-top: 10px;
+}
+
+.add-to-cart{
+    margin-top: 45px;
+    width: 100px;
+    height: 25px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(86, 171, 252);
+    color: white;
+}

@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.containerForm{
+    width: 400px;
+    border: none;
+    background-color:rgb(245, 245, 245) ;
+    height: 330px;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+    margin-left: 40px;
+    margin-top: 40px;
+}
+.titleFrom{
+    margin-top: 10px;
+    color: rgb(85, 85, 85);
+}
+
+.form input,select,textarea{
+    width: 260px;
+    height: 25px;
+    margin-bottom: 25px;
+    padding: 3px;
+    border: none;
+}
+
+.form{
+    margin-top: 20px;
+}
+
+
+.addBtn{
+    width: 200px;
+    height: 30px;
+    border: none;
+    border-radius: 15px;
+    background-color: rgb(53, 153, 247);
+    color: aliceblue;
+}
+
+.form .formError {
+    margin-bottom: 5px;
+}
+
+.error{
+    line-height: 12px;
+    margin-bottom: 10px;
+    color: red;
+}
